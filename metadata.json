@@ -1,0 +1,6 @@
+{
+  "name": "Monumen Juang 45",
+  "description": "Simulasi 3D interaktif taman Monumen Juang 45 dan patung Ir. Soekarno berdasarkan skrip rekonstruksi Blender.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
